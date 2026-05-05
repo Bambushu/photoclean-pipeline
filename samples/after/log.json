@@ -1,0 +1,44 @@
+[
+  {
+    "file": "gear.jpg",
+    "input_size": [
+      800,
+      489
+    ],
+    "output_size": [
+      800,
+      489
+    ],
+    "edge_sharpness": 0.1456,
+    "needs_review": false,
+    "elapsed_sec": 2.56
+  },
+  {
+    "file": "motor.jpg",
+    "input_size": [
+      800,
+      600
+    ],
+    "output_size": [
+      800,
+      600
+    ],
+    "edge_sharpness": 0.1482,
+    "needs_review": false,
+    "elapsed_sec": 0.47
+  },
+  {
+    "file": "tool.jpg",
+    "input_size": [
+      800,
+      533
+    ],
+    "output_size": [
+      800,
+      533
+    ],
+    "edge_sharpness": 0.1697,
+    "needs_review": false,
+    "elapsed_sec": 0.48
+  }
+]
